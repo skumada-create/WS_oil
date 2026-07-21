@@ -1,0 +1,715 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{
+  font-family: "Noto Serif JP",serif;
+  font-size: 16px;
+  color: #333333;
+	max-width: 980px;
+	margin: 0 auto;
+}
+.ff-Cormorant-Garamond{
+	font-family: "Cormorant Garamond",serif;
+}
+.ff-Lato{
+	font-family: "Lato",serif;
+}
+a {
+  text-decoration: none;
+}
+  /* リンクを付けると文字色が青くなり、下線が引かれれてしまう */
+  /* それを防ぐために、text-decoration: none;をCSSのbodyの記述の後くらいに入れてあげると下線が消える */
+  /* 文字色は、htmlのaにクラス名を付け、cssで文字色を指定すれば解消できる */
+/* ヘッダー start */
+h1{
+  font-family: "Cormorant Garamond";
+  font-size: 16px;
+  font-weight: bold; 
+}
+.header_logo{
+  color: #333333; /* aタグによる文字色の青も、これで指定の色になる */
+}
+/* ヘッダー end */
+/* メインビジュアル start */
+.firstview img{
+  width: 100%;
+}
+.header_logo{
+  position: absolute;
+  top: 20;
+  left: 60;
+}
+/* メインビジュアル end */
+/* sectionタグの共通事項 start */
+h2{
+  font-family: "Cormorant Garamond";
+  font-size: 48px;
+  font-weight: 400;
+  color: #333333;
+  text-align: center;
+  line-height: 1;
+  /* 指定しておくことで文字が常にline-height:1になる */
+  /* デバイスにより勝手に文字サイズが変わることがなく、常に一定の大きさで文字が読める */
+}
+h3{
+  font-family: "Noto Serif JP";
+  font-size: 21px;
+  font-weight: 400;
+  color: #333333;
+  text-align: center;
+  margin: 13px 0 43px;
+}
+.button{
+  font-family: "Kosugi Maru", "Noto Sans JP","Hiragino Sans";
+  font-size: 16px;
+  font-weight: 400;
+  color: #333333;
+  text-align: center;
+  border: solid 1px #040000; /* 以降ボタンの枠 */
+  padding: 13px 41px;
+  border-radius: 16px;
+  width: 42.7%; /* ボタン枠はpxよりも％で表現したほうが、デバイスによる変化にも対応できる */
+  margin: 0px auto;
+}
+
+/* sectionタグの共通事項 end */
+
+.oil{
+	background: url("images/oil_drop.png") no-repeat center bottom/cover;
+	text-align: center;
+	max-width: 980px;
+	padding: 0px 62px 0px;
+	margin: 0 auto;
+	position: relative;
+	z-index: -5;
+}
+.oil-text1{
+	padding: 180px 0px 40px;
+	font-size: 21px;
+	color: #897F79;
+}
+.oil-text2{
+	padding: 40px 0px 15px;
+}
+.oil-text3{
+	padding: 15px 0px 15px;
+}
+.oil-text4{
+	padding: 15px 0px;
+	margin-bottom: 100px;
+}
+.point-under {
+	background: linear-gradient(transparent 50%, #dbd8d7 50%);
+}
+
+
+.trial-kit-ctn-01{
+  margin: 0px auto;
+  background-color: #fff;
+  position: relative;
+  max-width: 580px;
+	box-shadow: 0px 0px 30px rgba(222,206,172,0.2);
+	height: 185px;
+	z-index: -3;
+}
+.oil-bottles-img01{
+	width: 100%;
+    height: auto;
+	flex-basis: 225px;
+	margin-top: 49px;
+	margin-left: 45px; 
+	margin-right: 20px;
+	z-index: 0;
+}
+
+.ribbon1 {
+  display: inline-block;
+  position: relative;
+  margin-left: 71px;
+  height: 47px;
+  top: 20px;
+	right: 47px;
+  text-align: center;
+  box-sizing: border-box;
+}
+.ribbon1:before {/*左側のリボン端*/
+  content: '';
+  position: absolute;
+  width: 10px;
+  bottom: -10px;
+  left: -27px;
+  z-index: -2;
+  border: 20px solid #8972c0;
+  border-left-color: transparent;/*山形に切り抜き*/
+}
+
+.ribbon1:after {/*右側のリボン端*/
+  content: '';
+  position: absolute;
+  width: 10px;
+  bottom: -10px;
+  right: -27px;
+  z-index: -2;
+  border: 20px solid #8972c0;
+  border-right-color: transparent;/*山形に切り抜き*/
+}
+
+.ribbon1 h2 {
+  display: inline-block;
+  position: relative;
+  margin: 0;
+  padding: 0 20px;
+  line-height: 45px;
+  font-size: 18px;
+  color: #FFF;
+  background: #8972c0;/*真ん中の背景色*/
+}
+.ribbon1 h2:before {
+  position: absolute;
+  content: '';
+  top: 100%;
+  left: 0;
+  border: none;
+  border-bottom: solid 10px transparent;
+  border-right: solid 15px #594b96;/*左の折り返し部分*/
+}
+.ribbon1 h2:after {
+  position: absolute;
+  content: '';
+  top: 100%;
+  right: 0;
+  border: none;
+  border-bottom: solid 10px transparent;
+  border-left: solid 15px #594b96;/*右の折り返し部分*/
+}
+
+
+.first-run-limited{
+  display: inline-block;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+  border-radius: 100%;
+  background: #8972c0;
+  color: #FFF;
+  width: 64px;
+  height: 64px;
+  line-height: 18px;
+  top: -20px;
+	left:-20px;
+	position:absolute;
+}
+
+.trial-kit-01-main{
+  display: flex;
+  margin: 50px auto 50px;
+}
+.trial-kit-01-txt{
+	flex-basis: 392px;
+}
+.price-01-number{
+    font-size: 30px;
+    font-weight: 400;
+}
+.price-01-yen{
+	font-size: 30px;
+}
+.price-01-tax{
+	font-size: 16px;
+}
+.price-01{
+	color: #ad1644;
+	display: flex;
+	align-items: flex-end;
+	margin: 23px 0 10px;
+  justify-content: center;
+}
+.button-01{
+    height: auto;
+    margin: auto;
+    display: block;
+}
+.eucalyptus-left{
+	position: relative;
+	width: 180px;
+	top:-252px;
+	left:-202px;
+}
+.eucalyptus-right{
+	position: relative;
+	width: 180px;
+	top:-84px;
+	left:413px;
+    transform: rotate( 180deg );
+}
+
+
+/* お知らせ end */
+/* サービス start */
+.Point{
+  margin:100px 0px 100px;
+  position: relative;
+}
+.Point ol{
+  list-style-type: none;
+  padding: 0px 62px 0px;
+  width: 980px;
+}
+.Point ol li{
+  margin: 100px 0px 100px;
+}
+
+
+.Point01 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+/*.text-area {
+    width: 46.3%;
+    display: flex;
+    justify-content: space-between;
+    align-self: stretch;
+}*/
+.Point01-img {
+    width: 49.2%;
+    position: relative;
+	
+}
+.Point01-img:after{
+	content: "";
+    width: 410px;
+    height: 261px;
+    background: #e4ddcd;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: -1;
+}
+.Point-sub:after{
+	content: "";
+    display: block;
+   width: 13px;
+    height: 160px;
+    border-right: 1px solid #897f79;
+    margin-top: 42px;
+}
+/*.Point-sub:after {
+    content: "";
+    display: block;
+    background-color: #897f79;
+    width: 2px;
+    flex-grow: 1;
+}*/
+.number-01 {
+    width: 16.2228%;
+}
+.ttl-01 {
+	font-size: 21px;
+	color: #897f79;
+    width: 100%;
+    letter-spacing: .3em;
+    line-height: 1.429;
+    margin-top: 1.429em;
+    margin-bottom: 1.905em;
+}
+.exp-01 {
+    width: 100%;
+    font-family: "Noto Serif JP",serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+    line-height: 1.5;
+}
+
+/*.Point02-img{
+  display: flex;
+  
+  font-family: "Noto Sans JP";
+  font-size: 16px;
+  font-weight: normal;
+  color: #333333;
+  line-height: 1.5;
+  text-align: justify;
+}*/
+
+.Point_02{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  flex-direction: row-reverse;
+}
+
+.Point02-img {
+	display: flex;
+    width: 49.2%;
+    position: relative;
+}
+.Point02-img:after{
+	content: "";
+    width: 410px;
+    height: 261px;
+    background: #e4ddcd;
+    position: absolute;
+    top: 20px;
+    left: -20px;
+    z-index: -1;
+}
+.number-02 {
+    width: 16.2228%;
+}
+.ttl-02 {
+	font-size: 21px;
+	color: #897f79;
+    width: 100%;
+    letter-spacing: .3em;
+    line-height: 1.429;
+    margin-top: 1.429em;
+    margin-bottom: 1.905em;
+}
+.exp-02 {
+    width: 100%;
+    font-family: "Noto Serif JP",serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+    line-height: 1.5;
+}
+
+.Point_03 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.Point03-img {
+    width: 49.2%;
+    position: relative;
+}
+.Point03-img:after{
+	content: "";
+    width: 410px;
+    height: 261px;
+    background: #e4ddcd;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: -1;
+}
+.number-03 {
+    width: 16.2228%;
+}
+.ttl-03 {
+	font-size: 21px;
+	color: #897f79;
+    width: 100%;
+    letter-spacing: .3em;
+    line-height: 1.429;
+    margin-top: 1.429em;
+    margin-bottom: 1.905em;
+}
+.exp-03 {
+    width: 100%;
+    font-family: "Noto Serif JP",serif;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+    line-height: 1.5;
+}
+.water_drop01{
+	position: relative;
+	width: 89px;
+	top:-1097px;
+	left:441px;
+	opacity: 0.4;
+}
+.eucalyptus{
+	position: absolute;
+	width: 249px;
+	top:1155px;
+	left:0px;
+	z-index: 2
+}
+.jasmine{
+	position: absolute;
+	width: 174px;
+	top:763px;
+	left:808px;
+	transform: rotateY( 180deg );
+}
+.highlight{
+	color: #8972c0;
+}
+/* サービス end */
+/* 会社概要 start */
+
+.voice-lavender {
+	position: absolute;
+	width: auto;
+	top: 72px;
+	left:675px;
+	opacity: 0.5;
+}
+.water_drop02{
+	position: relative;
+	width: 71px;
+	top:237px;
+	left:893px;
+	opacity: 0.5;
+}
+.Voice{
+	background: url("images/Voice_background.png") no-repeat left center/cover;
+  margin-top: 100px;
+	padding-bottom: 100px;
+	position: relative;
+	z-index: 0;
+}
+
+.Voice-Article{
+	position: relative;
+    display: flex;
+    box-sizing: border-box;
+	list-style: none;
+	justify-content: center;
+}
+
+.Voice-01{
+	width: 260px;
+	padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 4px -2px gray;
+    margin:0px 20px 0px 62px;
+	height: 489px;
+}
+
+.Voice-01-img ,.Voice-02-img ,.Voice-03-img{
+	border: solid 1px #333333; 
+  padding: 10px;
+	margin: auto;
+  display: block;
+}
+																																
+.Voice-02{
+	width: 260px;
+	padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 4px -2px gray;
+    margin:0px 20px 0px 20px;
+	height: 489px;
+}
+.Voice-03{
+	width: 260px;
+	padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 4px -2px gray;
+    margin:0px 62px 0px 20px;
+	height: 489px;
+}
+.username{
+	color: #897f79;
+	text-decoration:underline solid #897f79;
+	text-underline-offset: 0.5em;
+	text-align: center;
+	margin: 25px 0 35px;
+}
+.voice-under {
+	background: linear-gradient(transparent 50%, #d2cbff 50%);
+}
+.water_drop03{
+	position: absolute;
+	width: 71px;
+	top:836px;
+	left:34px;
+	opacity: 0.5;
+	transform: rotate(-271deg);
+}
+
+.trial_kit②{
+	background:url("images/trial_kit_background.png") no-repeat left center/cover ;
+	z-index: 0;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  position: absolute;
+}
+.trial-kit-02-main{
+  background-color: #ffffff;
+  max-width:541px;
+  margin: 0px auto ;
+  padding: 20px;
+	height: 557px;
+	z-index: 1;
+}
+.ribbon2 {
+  /* display: inline-block; */
+  position: relative;
+  margin-top: 10px ;
+  /* margin-left: 35px; */
+  height: 45px;
+  text-align: center;
+  box-sizing: border-box;
+}
+.ribbon2:before {/*左側のリボン端*/
+  content: '';
+  position: absolute;
+  width: 10px;
+  bottom: -10px;
+  left: 107px;
+  z-index: 2;
+  border: 20px solid #8972c0;
+  border-left-color: transparent;/*山形に切り抜き*/
+}
+
+.ribbon2:after {/*右側のリボン端*/
+  content: '';
+  position: absolute;
+  width: 10px;
+  bottom: -10px;
+  right: 107px;
+  z-index: 2;
+  border: 20px solid #8972c0;
+  border-right-color: transparent;/*山形に切り抜き*/
+}
+
+.ribbon2 h2 {
+  display: inline-block;
+  position: relative;
+  margin: 0;
+  padding: 0 20px;
+  line-height: 45px;
+  font-size: 18px;
+  color: #FFF;
+  background: #8972c0;/*真ん中の背景色*/
+	z-index: 4;
+}
+.ribbon2 h2:before {
+  position: absolute;
+  content: '';
+  top: 100%;
+  left: 0;
+  border: none;
+  border-bottom: solid 10px transparent;
+  border-right: solid 15px #594b96;/*左の折り返し部分*/
+	z-index: 3;
+}
+.ribbon2 h2:after {
+  position: absolute;
+  content: '';
+  top: 100%;
+  right: 0;
+  border: none;
+  border-bottom: solid 10px transparent;
+  border-left: solid 15px #594b96;/*右の折り返し部分*/
+	z-index: 3;
+}
+.oil-bottles{
+	width: 100%;
+    height: auto;
+   text-align:center;
+	margin-top: 26px;
+}
+.price{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.first-run-limited-02{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+  border-radius: 100%;
+  background: #8972c0;
+  color: #FFF;
+  width: 64px;
+  height: 64px;
+  line-height: 18px;
+	position:relative;
+}
+.price-02{
+	color: #ad1644;
+	display: flex;
+	align-items: flex-end;
+  justify-content: center;
+}
+.price-02-number{
+    font-size: 48px;
+    font-weight: 400;
+}
+.price-02-yen{
+	font-size: 48px;
+}
+.price-02-tax{
+	font-size: 21px;
+}
+.button{
+	    width: 100%;
+    height: auto;
+    display: block;
+    border-style: none;
+    vertical-align: bottom;
+}
+
+.purchase-service{
+	display: block;
+	margin:  0 auto 30px;
+	z-index: 2;
+}
+.purchase-service-txt{
+	display: flex;
+	flex-basis: auto;
+}
+.free-shipping{
+	
+  position: relative;
+  top: 175;
+  left: 0;
+	z-index: 3;
+}
+.Same-day-delivery{
+  position: relative;
+  top: 175;
+  left: 0;
+}
+.Returns-exchanges-OK{
+  position: relative;
+  top: 175;
+  left: 0;
+}
+
+/* フッター start */
+.footer{
+  background-color: #deceac;
+  height: 90px;
+  position: absolute;
+}
+.Top{
+  position: absolute;
+  bottom: -3698px;
+  right: 389px;
+  position: relative;
+}
+.footer small{
+  display: block;
+  font-family: "Noto Sans JP";
+  font-size: 12px;
+  font-weight: normal;
+  text-align: center;
+  padding-bottom: 15px;
+  margin: 0 auto;
+}
+.trial_kit_3{
+	display: flex;
+	width: 100%;
+    position: fixed;
+	justify-content: center;
+    bottom: 0;
+    left: 0;
+    z-index: 5;
+}
+/* フッター
+\end */
