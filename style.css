@@ -35,17 +35,16 @@ h1{
   width: 100%;
 }
 .header_logo{
-  display: flex;
   position: absolute;
-  top: -20;
-  left: -60;
+  top: 20;
+  left: 60;
 }
 /* メインビジュアル end */
 /* sectionタグの共通事項 start */
 h2{
   font-family: "Cormorant Garamond";
   font-size: 48px;
-  font-weight: 500;
+  font-weight: 400;
   color: #333333;
   text-align: center;
   line-height: 1;
@@ -61,6 +60,7 @@ h3{
   margin: 13px 0 43px;
 }
 .button{
+  font-family: "Kosugi Maru", "Noto Sans JP","Hiragino Sans";
   font-size: 16px;
   font-weight: 400;
   color: #333333;
@@ -87,8 +87,6 @@ h3{
 	padding: 180px 0px 40px;
 	font-size: 21px;
 	color: #897F79;
-  font-weight: 500;
-  letter-spacing: .05em;
 }
 .oil-text2{
 	padding: 40px 0px 15px;
@@ -106,12 +104,11 @@ h3{
 
 
 .trial-kit-ctn-01{
-  margin: 50px auto 0px;
+  margin: 0px auto;
   background-color: #fff;
   position: relative;
   max-width: 580px;
 	box-shadow: 0px 0px 30px rgba(222,206,172,0.2);
-  border: 1px solid #e4ddcd;
 	height: 185px;
 	z-index: -3;
 }
@@ -139,8 +136,8 @@ h3{
   content: '';
   position: absolute;
   width: 10px;
-  bottom: -7px;
-  left: -26px;
+  bottom: -10px;
+  left: -27px;
   z-index: -2;
   border: 20px solid #8972c0;
   border-left-color: transparent;/*山形に切り抜き*/
@@ -150,21 +147,18 @@ h3{
   content: '';
   position: absolute;
   width: 10px;
-  bottom: -7px;
-  right: -26px;
+  bottom: -10px;
+  right: -27px;
   z-index: -2;
   border: 20px solid #8972c0;
   border-right-color: transparent;/*山形に切り抜き*/
 }
 
 .ribbon1 h2 {
-  font-family: "Noto Serif JP";
-  letter-spacing: .03em;
-  font-size: 16px;
   display: inline-block;
   position: relative;
   margin: 0;
-  padding: 0 17px;
+  padding: 0 20px;
   line-height: 45px;
   font-size: 18px;
   color: #FFF;
@@ -208,13 +202,12 @@ h3{
 
 .trial-kit-01-main{
   display: flex;
-  margin: 0px auto 0px;
+  margin: 50px auto 50px;
 }
 .trial-kit-01-txt{
 	flex-basis: 392px;
 }
 .price-01-number{
-    font-family: "Lato";
     font-size: 30px;
     font-weight: 400;
 }
@@ -239,13 +232,13 @@ h3{
 .eucalyptus-left{
 	position: relative;
 	width: 180px;
-	top:-224px;
+	top:-252px;
 	left:-202px;
 }
 .eucalyptus-right{
 	position: relative;
 	width: 180px;
-	top:-28px;
+	top:-84px;
 	left:413px;
     transform: rotate( 180deg );
 }
@@ -280,6 +273,7 @@ h3{
     align-self: stretch;
 }*/
 .Point01-img {
+    width: 49.2%;
     position: relative;
 	
 }
@@ -315,7 +309,7 @@ h3{
 	font-size: 21px;
 	color: #897f79;
     width: 100%;
-    letter-spacing: .05em;
+    letter-spacing: .3em;
     line-height: 1.429;
     margin-top: 1.429em;
     margin-bottom: 1.905em;
@@ -351,6 +345,7 @@ h3{
 
 .Point02-img {
 	display: flex;
+    width: 49.2%;
     position: relative;
 }
 .Point02-img:after{
@@ -364,14 +359,13 @@ h3{
     z-index: -1;
 }
 .number-02 {
-    width: 100%;
-    text-align: end;
+    width: 16.2228%;
 }
 .ttl-02 {
 	font-size: 21px;
 	color: #897f79;
     width: 100%;
-    letter-spacing: .05em;
+    letter-spacing: .3em;
     line-height: 1.429;
     margin-top: 1.429em;
     margin-bottom: 1.905em;
@@ -394,6 +388,7 @@ h3{
 }
 
 .Point03-img {
+    width: 49.2%;
     position: relative;
 }
 .Point03-img:after{
@@ -413,7 +408,7 @@ h3{
 	font-size: 21px;
 	color: #897f79;
     width: 100%;
-    letter-spacing: .05em;
+    letter-spacing: .3em;
     line-height: 1.429;
     margin-top: 1.429em;
     margin-bottom: 1.905em;
@@ -428,9 +423,10 @@ h3{
     line-height: 1.5;
 }
 .water_drop01{
-	position: absolute;
+	position: relative;
 	width: 89px;
-	left:-59px;
+	top:-1097px;
+	left:441px;
 	opacity: 0.4;
 }
 .eucalyptus{
@@ -455,15 +451,15 @@ h3{
 
 .voice-lavender {
 	position: absolute;
-	width: 283px;
-	top: -7px;
-	left:697px;
+	width: auto;
+	top: 72px;
+	left:675px;
 	opacity: 0.5;
 }
 .water_drop02{
 	position: relative;
 	width: 71px;
-	top:147px;
+	top:237px;
 	left:893px;
 	opacity: 0.5;
 }
@@ -487,15 +483,13 @@ h3{
 	width: 260px;
 	padding: 20px;
     background-color: #ffffff;
-    box-shadow: 0px 0px 30px rgba(200, 203, 196, 0.3);
+    box-shadow: 2px 2px 4px -2px gray;
     margin:0px 20px 0px 62px;
 	height: 489px;
-  line-height: 1.75;
-  text-align: justify;
 }
 
 .Voice-01-img ,.Voice-02-img ,.Voice-03-img{
-	border: solid 1px #897f79; 
+	border: solid 1px #333333; 
   padding: 10px;
 	margin: auto;
   display: block;
@@ -505,21 +499,17 @@ h3{
 	width: 260px;
 	padding: 20px;
     background-color: #ffffff;
-    box-shadow: 0px 0px 30px rgba(200, 203, 196, 0.3);
+    box-shadow: 2px 2px 4px -2px gray;
     margin:0px 20px 0px 20px;
 	height: 489px;
-  line-height: 1.75;
-  text-align: justify;
 }
 .Voice-03{
 	width: 260px;
 	padding: 20px;
     background-color: #ffffff;
-    box-shadow: 0px 0px 30px rgba(200, 203, 196, 0.3);
+    box-shadow: 2px 2px 4px -2px gray;
     margin:0px 62px 0px 20px;
 	height: 489px;
-  line-height: 1.75;
-  text-align: justify;
 }
 .username{
 	color: #897f79;
@@ -534,7 +524,7 @@ h3{
 .water_drop03{
 	position: absolute;
 	width: 71px;
-	top:731px;
+	top:836px;
 	left:34px;
 	opacity: 0.5;
 	transform: rotate(-271deg);
@@ -543,8 +533,9 @@ h3{
 .trial_kit②{
 	background:url("images/trial_kit_background.png") no-repeat left center/cover ;
 	z-index: 0;
-  padding: 100px 0px 100px;
-  position: relative;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  position: absolute;
 }
 .trial-kit-02-main{
   background-color: #ffffff;
@@ -553,8 +544,6 @@ h3{
   padding: 20px;
 	height: 557px;
 	z-index: 1;
-	box-shadow: 0px 0px 30px rgba(219, 216, 215, 0.3);
-	
 }
 .ribbon2 {
   /* display: inline-block; */
@@ -570,7 +559,7 @@ h3{
   position: absolute;
   width: 10px;
   bottom: -10px;
-  left: 102px;
+  left: 107px;
   z-index: 2;
   border: 20px solid #8972c0;
   border-left-color: transparent;/*山形に切り抜き*/
@@ -581,19 +570,17 @@ h3{
   position: absolute;
   width: 10px;
   bottom: -10px;
-  right: 102px;
+  right: 107px;
   z-index: 2;
   border: 20px solid #8972c0;
   border-right-color: transparent;/*山形に切り抜き*/
 }
 
 .ribbon2 h2 {
-  font-family: "Noto Serif JP";
-  letter-spacing: .03em;
   display: inline-block;
   position: relative;
   margin: 0;
-  padding: 0 18px;
+  padding: 0 20px;
   line-height: 45px;
   font-size: 18px;
   color: #FFF;
@@ -650,10 +637,8 @@ h3{
   justify-content: center;
 }
 .price-02-number{
-  font-family: "Lato";
     font-size: 48px;
     font-weight: 400;
-	padding-left: 20px;
 }
 .price-02-yen{
 	font-size: 48px;
@@ -699,14 +684,13 @@ h3{
 /* フッター start */
 .footer{
   background-color: #deceac;
-  height: 72px;
-	position: static;
-	width:980px;
-	bottom: -3582px;
+  height: 90px;
+  position: absolute;
 }
 .Top{
-  bottom: 54px;
-  right: -875px;
+  position: absolute;
+  bottom: -3698px;
+  right: 389px;
   position: relative;
 }
 .footer small{
@@ -717,8 +701,6 @@ h3{
   text-align: center;
   padding-bottom: 15px;
   margin: 0 auto;
-	position: relative;
-	top:-55px;
 }
 .trial_kit_3{
 	display: flex;
@@ -728,12 +710,6 @@ h3{
     bottom: 0;
     left: 0;
     z-index: 5;
-	margin-bottom: 20px;
-}
-.blank-space{
-  background-color: #ffffff;
-  height: 163px;
-	width:980px;
 }
 /* フッター
 \end */
