@@ -643,7 +643,8 @@ h3{
 	color: #ad1644;
 	display: flex;
 	align-items: flex-end;
-  justify-content: center;
+  　justify-content: center;
+	margin-left: 28px;
 }
 .price-02-number{
     font-size: 48px;
