@@ -695,6 +695,12 @@ h3{
   background-color: #deceac;
   height: 90px;
   position: absolute;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 15px;
+  box-sizing: border-box;
 }
 .Top{
   position: absolute;
