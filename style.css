@@ -545,6 +545,15 @@ h3{
 	height: 557px;
 	z-index: 1;
 }
+.trial_kit② {
+  position: relative;
+  width: 100%;
+}
+
+.trial-kit-02-main {
+  max-width: 541px;
+  margin: 0 auto;
+}
 .ribbon2 {
   /* display: inline-block; */
   position: relative;
