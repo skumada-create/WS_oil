@@ -702,14 +702,14 @@ h3{
   padding-bottom: 15px;
   box-sizing: border-box;
 }
-.footer .Top {
+.Top {
   position: absolute;
   top: -50px;
-  right: 25px;
+  right: 20px;
   bottom: auto;
   left: auto;
 }
-.footer .Top img {
+.Top img {
   display: block;
   width: 95px;
   height: auto;
