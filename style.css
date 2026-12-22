@@ -694,7 +694,7 @@ h3{
 .footer{
   background-color: #deceac;
   height: 90px;
-  position: absolute;
+  position: relative;
   width: 100%;
   display: flex;
   justify-content: center;
