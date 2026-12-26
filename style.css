@@ -526,10 +526,11 @@ h3{
 .water_drop03{
 	position: absolute;
 	width: 71px;
-	top:836px;
-	left:34px;
+	height: auto;
+	bottom: 35px;
+	left: 34px;
 	opacity: 0.5;
-	transform: rotate(-271deg);
+	transform: rotate(90deg);
 }
 
 .trial_kit②{
