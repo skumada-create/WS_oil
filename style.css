@@ -458,11 +458,12 @@ h3{
 	opacity: 0.5;
 }
 .water_drop02{
-	position: relative;
-	width: 71px;
-	top:237px;
-	left:893px;
-	opacity: 0.5;
+	position: absolute;
+	width: 69px;
+	top: 162px;
+	right: 12px;
+	height: auto;
+	z-index: -1;
 }
 .Voice{
 	background: url("images/Voice_background.png") no-repeat left center/cover;
